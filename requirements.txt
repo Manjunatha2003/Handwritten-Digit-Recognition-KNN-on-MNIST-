@@ -1,0 +1,6 @@
+streamlit
+numpy
+scikit-learn
+matplotlib
+tensorflow  # (only if using MNIST dataset)
+opencv-python  # (for uploaded images)
